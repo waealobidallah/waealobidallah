@@ -1,7 +1,7 @@
 # Waeal J. Obidallah, PhD
 
 **Associate Professor of Information Systems** at Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh  
-**Capacity Building Consultant** at the Saudi Data & AI Authority (SDAIA)
+**AI and Data Capability Building Consultant** at the Saudi Data & AI Authority (SDAIA)
 
 My work centres on **artificial intelligence** and **innovation**: applying AI and machine learning to real problems in healthcare, education, and security, and studying how organizations adopt and transform with emerging technologies. I do this across research, teaching, and national-level AI capacity-building programs.
 
